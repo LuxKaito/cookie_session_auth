@@ -37,18 +37,22 @@ This project demonstrates a complete authentication system using Express.js, Mon
 
 - **Method**: `POST`
 - **URL**: `http://localhost:3000/auth/register`
-- **Headers**: `Content-Type: application/json`
 
+**✅ Successful Registration:**
 ![Registration Success](img/1.png)
+
+**❌ Duplicate User Error:**
 ![Registration Error - Duplicate User](img/10.png)
 
 ### 2. User Login
 
 - **Method**: `POST`
 - **URL**: `http://localhost:3000/auth/login`
-- **Headers**: `Content-Type: application/json`
 
+**✅ Successful Login:**
 ![Login Success](img/4.png)
+
+**❌ Invalid Credentials Error:**
 ![Login Error - Invalid Credentials](img/6.png)
 
 ### 3. Protected Profile Access
@@ -56,7 +60,10 @@ This project demonstrates a complete authentication system using Express.js, Mon
 - **Method**: `GET`
 - **URL**: `http://localhost:3000/auth/profile`
 
+**❌ Unauthorized Access (No Session):**
 ![Unauthorized Access](img/11.png)
+
+**✅ Authorized Access (With Valid Session):**
 ![Authorized Access](img/9.png)
 
 ### 4. User Logout
@@ -64,17 +71,16 @@ This project demonstrates a complete authentication system using Express.js, Mon
 - **Method**: `GET`
 - **URL**: `http://localhost:3000/auth/logout`
 
+**✅ Successful Logout:**
 ![Logout Success](img/8.png)
 
 ### 5. MongoDB Session Management
-
 
 **Sessions Collection After Login** (Session created when user logs in):
 ![Sessions Collection After Login](img/2.png)
 
 **Sessions Collection After Logout** (Empty after logout):
 ![Empty Sessions After Logout](img/3.png)
-
 
 ## 📝 API Endpoints Summary
 
